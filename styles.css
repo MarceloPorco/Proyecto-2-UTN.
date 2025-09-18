@@ -1,0 +1,51 @@
+body{
+    margin: 0px;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color: rgb(99, 0, 192);
+    --secundary-color: rgb(113, 134, 161);
+}
+
+.registration__form--container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 660px;
+}
+.registration__form{
+    display: flex;
+    flex-direction: column;
+    margin: 28px 0;
+    >label{
+        font-size: 21px;
+    }
+    >input{
+        height: 31px;
+        color: rgb(113, 134, 161);
+        appearance: none;
+        width: 450px;
+        border: var(--primary-color) 2px solid;
+    }
+}
+.registration__input--btn{
+    font-size: 21px;
+    border-radius: 9px;
+    border: none;
+    padding: 7px;
+    background-color: var(--primary-color);
+    color: aliceblue;
+}
+.verification__error{
+    padding: 4px;
+    background-color: rgba(255, 0, 0, 0.938);
+    color: aliceblue;
+    border-radius: 4px;
+}
+.verification__correct{
+    padding: 4px;
+    background-color: rgba(24, 247, 4, 0.938);
+    color: aliceblue;
+    border-radius: 4px;
+}
